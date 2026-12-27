@@ -1,0 +1,17 @@
+{
+  "accounts": [
+    {"masked_account": "XXXX1234", "opening_balance": "10000.00", "closing_balance": "12500.50",
+     "period": {"from": "2026-12-01", "to": "2026-12-31"},
+     "transactions": [
+       {"txn_id": "t1", "date": "2026-12-02", "type": "CREDIT", "amount": "5,000.00", "narration": "salary"},
+       {"txn_id": "t2", "date": "2026-12-05", "type": "DEBIT", "amount": "2,499.50", "narration": "rent"},
+       {"txn_id": "t2", "date": "2026-12-05", "type": "DEBIT", "amount": "2,499.50", "narration": "rent"}
+     ]},
+    {"masked_account": "XXXX9999", "opening_balance": "0.00", "closing_balance": "250.00",
+     "period": {"from": "2026-12-01", "to": "2026-12-31"},
+     "transactions": [
+       {"txn_id": "u1", "date": "2026-12-01", "type": "CREDIT", "amount": "500.00"},
+       {"txn_id": "u2", "date": "2027-01-02", "type": "DEBIT", "amount": "400.00"}
+     ]}
+  ]
+}
